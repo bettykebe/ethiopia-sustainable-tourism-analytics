@@ -1,0 +1,26 @@
+{
+  "rows": 30,
+  "columns": 5,
+  "missing_cells": 0,
+  "duplicate_full_rows": 0,
+  "duplicate_years": 0,
+  "entities": [
+    "Ethiopia"
+  ],
+  "country_codes": [
+    "ETH"
+  ],
+  "world_regions": [
+    "Africa"
+  ],
+  "year_min": 1995,
+  "year_max": 2024,
+  "unique_years": 30,
+  "negative_arrivals": 0,
+  "zero_arrivals": 0,
+  "missing_years": [],
+  "arrival_min": 103000.0,
+  "arrival_max": 933000.0,
+  "arrival_mean": 431466.6666666667,
+  "arrival_median": 370500.0
+}
